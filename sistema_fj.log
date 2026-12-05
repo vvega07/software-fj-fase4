@@ -1,0 +1,35 @@
+2026-12-05 01:56:16 | INFO     | main | === INICIO DE SIMULACIÓN INTEGRAL - SOFTWARE FJ ===
+2026-12-05 01:56:16 | INFO     | gestor_sistema | Sistema GestorSoftwareFJ inicializado correctamente en memoria.
+2026-12-05 01:56:16 | INFO     | cliente | Cliente registrado exitosamente: CLI-001 - Laura Mendoza
+2026-12-05 01:56:16 | INFO     | cliente | Cliente registrado exitosamente: CLI-002 - Andrés Felipe Gómez
+2026-12-05 01:56:16 | INFO     | gestor_sistema | Gestor: Cliente 'CLI-001' agregado al directorio en memoria.
+2026-12-05 01:56:16 | INFO     | gestor_sistema | Gestor: Cliente 'CLI-002' agregado al directorio en memoria.
+2026-12-05 01:56:16 | ERROR    | main | Operación 2 controlada (DatoInvalidoError): [ERR-DATO-INVALIDO] El nombre 'Carlos 123' contiene caracteres o números no permitidos.
+2026-12-05 01:56:16 | ERROR    | main | Operación 3A controlada (ParametroFaltanteError): [ERR-PARAM-FALTANTE] El nombre del cliente es obligatorio.
+2026-12-05 01:56:16 | INFO     | cliente | Cliente registrado exitosamente: CLI-005 - Mariana Torres
+2026-12-05 01:56:16 | ERROR    | main | Operación 3B controlada (Duplicidad): [ERR-DATO-INVALIDO] Ya existe un cliente registrado con el documento '1085234987'.
+2026-12-05 01:56:16 | INFO     | servicio | Servicio ReservaSala creado: SRV-SALA-01 - Sala Ejecutiva Innovación
+2026-12-05 01:56:16 | INFO     | servicio | Servicio AlquilerEquipo creado: SRV-EQP-01 - Pack Workstations Desarrollo
+2026-12-05 01:56:16 | INFO     | servicio | Servicio AsesoriaEspecializada creado: SRV-ASE-01 - Consultoría Arquitectura Cloud
+2026-12-05 01:56:16 | INFO     | servicio | Servicio ReservaSala creado: SRV-SALA-02 - Auditorio Principal
+2026-12-05 01:56:16 | INFO     | gestor_sistema | Gestor: Servicio 'SRV-SALA-01' agregado al catálogo en memoria.
+2026-12-05 01:56:16 | INFO     | gestor_sistema | Gestor: Servicio 'SRV-EQP-01' agregado al catálogo en memoria.
+2026-12-05 01:56:16 | INFO     | gestor_sistema | Gestor: Servicio 'SRV-ASE-01' agregado al catálogo en memoria.
+2026-12-05 01:56:16 | INFO     | gestor_sistema | Gestor: Servicio 'SRV-SALA-02' agregado al catálogo en memoria.
+2026-12-05 01:56:16 | ERROR    | main | Operación 5A controlada (Tarifa negativa): [ERR-DATO-INVALIDO] La tarifa base (-50000.0) debe ser mayor a cero.
+2026-12-05 01:56:16 | ERROR    | main | Operación 5B controlada (Aforo inválido): [ERR-DATO-INVALIDO] La capacidad de la sala debe ser un entero entre 2 y 200 personas.
+2026-12-05 01:56:16 | ERROR    | main | Operación 6 controlada (CalculoInconsistenteError): [ERR-CALCULO] El porcentaje de descuento (0.95) debe estar entre 0.0 (0%) y 0.80 (80%).
+2026-12-05 01:56:16 | INFO     | reserva | Reserva creada [RES-001] | Cliente: Laura Mendoza | Servicio: Sala Ejecutiva Innovación | Total: $305,235.00
+2026-12-05 01:56:16 | INFO     | reserva | Reserva [RES-001] CONFIRMADA exitosamente.
+2026-12-05 01:56:16 | INFO     | reserva | Reserva [RES-001] PROCESADA. Valor facturado: $305,235.00
+2026-12-05 01:56:16 | INFO     | main | Auditoría finally Operación 7: Disponibilidad de 'SRV-SALA-01' = True
+2026-12-05 01:56:16 | ERROR    | main | Operación 8 controlada | Excepción: [ERR-RESERVA-INVALIDA] No fue posible crear la reserva 'RES-002': El servicio 'Auditorio Principal' [SRV-SALA-02] no está disponible actualmente. | Causa raíz: ServicioNoDisponibleError
+2026-12-05 01:56:16 | ERROR    | main | Operación 9 controlada | Excepción: [ERR-RESERVA-INVALIDA] No fue posible crear la reserva 'RES-003': No se encontró ningún cliente con el ID 'CLI-999'. | Causa raíz: DatoInvalidoError
+2026-12-05 01:56:16 | INFO     | reserva | Reserva creada [RES-004] | Cliente: Andrés Felipe Gómez | Servicio: Pack Workstations Desarrollo | Total: $818,125.00
+2026-12-05 01:56:16 | INFO     | reserva | Reserva [RES-004] CONFIRMADA exitosamente.
+2026-12-05 01:56:16 | WARNING  | reserva | Reserva [RES-004] CANCELADA. Motivo: Reprogramación de cronograma del cliente
+2026-12-05 01:56:16 | INFO     | main | Auditoría finally Operación 10: Disponibilidad de 'SRV-EQP-01' = True
+2026-12-05 01:56:16 | ERROR    | main | Operación 11 controlada (Regla de estado): [ERR-RESERVA-INVALIDA] Operación denegada: la reserva [RES-001] ya fue PROCESADA y no puede cancelarse.
+2026-12-05 01:56:16 | INFO     | reserva | Reserva creada [RES-005] | Cliente: Laura Mendoza | Servicio: Consultoría Arquitectura Cloud | Total: $702,100.00
+2026-12-05 01:56:16 | INFO     | reserva | Reserva [RES-005] CONFIRMADA exitosamente.
+2026-12-05 01:56:16 | INFO     | main | === FIN DE SIMULACIÓN INTEGRAL - SOFTWARE FJ (SIN INTERRUPCIONES) ===
